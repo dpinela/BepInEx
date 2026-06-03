@@ -145,7 +145,7 @@ namespace BepInEx.Bootstrap
 					consoleLogListener.WriteUnityLogs = false;
 			}
 
-			if (PlatformHelper.Is(Platform.Unix))
+			if ((PlatformDetection.OS & OSKind.Posix) != 0)
 			{
 				Logger.LogInfo($"Detected Unity version: v{UnityVersion}");
 			}
