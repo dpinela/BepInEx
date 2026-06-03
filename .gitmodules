@@ -1,3 +1,4 @@
 [submodule "submodules/BepInEx.Harmony"]
 	path = submodules/BepInEx.Harmony
-	url = https://github.com/BepInEx/BepInEx.Harmony
+	url = https://github.com/dpinela/BepInEx.Harmony
+	branch = monomod-update
